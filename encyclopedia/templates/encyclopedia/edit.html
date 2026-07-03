@@ -1,0 +1,16 @@
+{% extends "encyclopedia/layout.html" %}
+
+{% block title%}
+
+Edit {{ title }}
+
+{% endblock %}
+
+{% block body %}
+<form action="" method="post">
+    {% csrf_token %}  
+    <h1 style="margin-bottom:40px; margin-top:30px">Edit {{ title }} Page</h1>
+    <textarea name="content" style="height:300px; width:90%; border:solid">{{ content }}</textarea><br>
+    <button type="submit" style=" width:20%; height:40px; border-radius:50px; background-color:#3366CC; color:white; margin-top:40px">Submit</button>
+</form>    
+{% endblock %}

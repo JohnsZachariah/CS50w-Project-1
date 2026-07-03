@@ -1,0 +1,18 @@
+{% extends "encyclopedia/layout.html" %}
+
+{% block title %}
+Create
+{% endblock %}
+
+{% block body %}
+<form action="" method="POST">
+    {% csrf_token %}
+    <div style="display: grid; grid-template-columns:15% 1fr;grid-template-rows:5% 10% 1fr 1fr;row-gap: 30px">
+    <label style="grid-row:2; grid-column:1">Enter Title:</label>           
+    <input placeholder="Title" type="text" name="title" style="grid-row: 2; grid-column: 2; height:50px; width:30%; align-items:center; padding-left:20px; border:solid">
+    <label style="grid-column:1; grid-row:3">Enter the content:</label>
+    <textarea placeholder="Content" name="content" style="height: 300px; width: 90%; grid-row:3; grid-column: 2; padding-left:20px; padding-top:15px; border:solid"></textarea>
+    <button type="submit" style="grid-column:2; grid-row: 4; width:20%; height:40px; border-radius:50px; background-color:#3366CC; color:white">Submit</button>
+    </div>
+</form>
+{% endblock %}
