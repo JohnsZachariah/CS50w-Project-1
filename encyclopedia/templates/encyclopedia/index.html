@@ -13,7 +13,7 @@
 
     <ul>
         {% for entry in entries %}
-            <a href="wiki/{{ entry }}"><li>{{ entry }}</li></a>
+            <a href="{% url 'entry' title=entry %}"><li>{{ entry }}</li></a>
         {% endfor %}
     </ul>
 
